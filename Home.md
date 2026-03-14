@@ -9,6 +9,11 @@ Esta situación complica procesos administrativos importantes como el control de
 Ante esta problemática, el proyecto **CheckInOut** propone el desarrollo de una aplicación web que permita digitalizar el registro de ingreso y salida de los trabajadores, centralizando la información en una plataforma que facilite el seguimiento del personal, mejore la precisión de los registros y optimice la gestión administrativa dentro de la empresa.
 
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 Paula Camila Acosta Alvarado 2220231020
 Adriana Michelle Diaz Suárez 2220231042
 Juan Daniel Tapiero Triana 2220252018
