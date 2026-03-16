@@ -1,1 +1,1 @@
-[Diagrama de Clases](https://drive.google.com/file/d/1vjmPkMQRazRM5JAFjXV6jC4AjnXr1vCv/view?usp=drive_link)
+![](https://drive.google.com/file/d/1vjmPkMQRazRM5JAFjXV6jC4AjnXr1vCv/view?usp=drive_link)
