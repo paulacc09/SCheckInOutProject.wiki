@@ -23,7 +23,7 @@
 ***
 
 ### Estimación de Costos
-* [Estimación de costos] (https://github.com/paulacc09/SCheckInOutProject/wiki/Estimaci%C3%B3n-de-Costos)
+* [Estimación de costos](https://github.com/paulacc09/SCheckInOutProject/wiki/Estimaci%C3%B3n-de-Costos)
 
 ***
 
