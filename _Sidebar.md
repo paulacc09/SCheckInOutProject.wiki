@@ -6,6 +6,16 @@
 
 ### Listado de Historias de Usuario
 * [Listado HU](https://github.com/paulacc09/SCheckInOutProject/wiki/Historias-de-Usuario)
+* [HU001](https://github.com/paulacc09/SCheckInOutProject/wiki/HU001)
+* [HU002](https://github.com/paulacc09/SCheckInOutProject/wiki/HU002)
+* [HU003](https://github.com/paulacc09/SCheckInOutProject/wiki/HU003)
+* [HU004](https://github.com/paulacc09/SCheckInOutProject/wiki/HU004)
+* [HU005](https://github.com/paulacc09/SCheckInOutProject/wiki/HU005)
+* [HU006](https://github.com/paulacc09/SCheckInOutProject/wiki/HU006)
+* [HU007](https://github.com/paulacc09/SCheckInOutProject/wiki/HU007)
+* [HU008](https://github.com/paulacc09/SCheckInOutProject/wiki/HU008)
+* [HU009](https://github.com/paulacc09/SCheckInOutProject/wiki/HU009)
+* [HU010](https://github.com/paulacc09/SCheckInOutProject/wiki/HU010)
 
 ***
 
