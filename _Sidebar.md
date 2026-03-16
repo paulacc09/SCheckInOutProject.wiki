@@ -27,7 +27,7 @@
 
 ***
 
-###Gestión de Riesgos
+### Gestión de Riesgos
 * [User Flow](https://github.com/paulacc09/SCheckInOutProject/wiki/User-Flow)
 
 ***
