@@ -1,1 +1,1 @@
-Diagrama de Clases
+<img width="1654" height="970" alt="image" src="https://github.com/user-attachments/assets/a18edf64-aba5-4618-9c62-6c3530bc80ed" />
