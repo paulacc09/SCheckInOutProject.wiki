@@ -2,7 +2,7 @@ La gestión de riesgos permite identificar posibles problemas que podrían afect
 
 Para el proyecto CheckInOut, se utilizó una matriz de probabilidad e impacto que permite clasificar los riesgos en niveles bajo, medio, alto o muy alto, facilitando la toma de decisiones para su mitigación.
 
-###Riesgos Identificados
+### Riesgos Identificados
 
 | ID | Riesgo | Probabilidad | Impacto | Nivel |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Para el proyecto CheckInOut, se utilizó una matriz de probabilidad e impacto qu
 | R5 | Pérdida de información en la base de datos | Poco probable | Catastrófico | Alto |
 | R6 | Falta de disponibilidad de algún miembro del equipo | Poco probable | Mayor | Medio |
 
-###Estrateias de Mitigación
+### Estrategias de Mitigación
 
 Para reducir el impacto de los riesgos identificados se aplicarán las siguientes estrategias:
 
