@@ -15,3 +15,18 @@ Para la estimación se consideran principalmente los siguientes recursos:
 | Frontend Developer | Desarrollo de interfaces de usuario y conexión con backend | 12 semanas |
 | Backend Developer | Desarrollo de APIs y lógica del sistema | 12 semanas |
 | Database & Testing | Diseño de base de datos, pruebas del sistema y validación de funcionalidades | 12 semanas |
+
+###Costos Tecnológicos
+Las herramientas utilizadas en el proyecto son principalmente software libre o con planes gratuitos, por lo que no generan costos directos para el desarrollo.
+
+| Herramienta | Tipo | Costo |
+|---|---|---|
+| React | Desarrollo Frontend | Gratuito |
+| Node.js | Desarrollo Backend | Gratuito |
+| PostgreSQL | Base de datos | Gratuito |
+| GitHub | Control de versiones | Gratuito |
+| Figma | Diseño de interfaces | Plan gratuito |
+| Vite | Herramienta de desarrollo | Gratuito |
+| Tailwind CSS | Framework de estilos | Gratuito |
+
+Debido al uso de herramientas de código abierto, el costo del proyecto se centra principalmente en el tiempo de desarrollo del equipo.
