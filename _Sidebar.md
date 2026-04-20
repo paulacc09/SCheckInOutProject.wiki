@@ -1,7 +1,7 @@
 ### Presentación del Proyecto
 
 * [Home](https://github.com/paulacc09/SCheckInOutProject/wiki)
-
+* [Sprints](https://github.com/paulacc09/SCheckInOutProject/wiki/Avance-de-Programaci%C3%B3n-%E2%80%94-Sprints)
 ***
 
 ### Listado de Historias de Usuario
