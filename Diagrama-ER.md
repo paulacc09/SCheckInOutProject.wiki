@@ -10,7 +10,8 @@ tipos de datos, restricciones y relaciones entre tablas.
 
 ## Diagrama
 
-![Diagrama ER](https://private-user-images.githubusercontent.com/259724587/581167095-0e64f353-a320-4975-ba2d-1571aa1f761c.jpg)
+<img width="3750" height="2813" alt="Blank diagram (3)_page-0001" src="https://github.com/user-attachments/assets/0c59bea3-a924-4923-891f-c9803c33ec20" />
+
 
 ---
 
@@ -18,6 +19,7 @@ tipos de datos, restricciones y relaciones entre tablas.
 
 | Elemento | Decisión |
 |---|---|
+
 | Tipos enumerados (`EstadoX`, `TipoX`) | Se mapean como `ENUM` o `VARCHAR(30)` |
 | `Boolean` | `BOOLEAN` (PostgreSQL) |
 | `DateTime` | `TIMESTAMP` |
