@@ -1,4 +1,4 @@
-`-- ============================================================
+` -- ============================================================
 -- CHECKINOUT - BASE DE DATOS FINAL (PRODUCCIÓN)
 -- ============================================================
 
@@ -424,4 +424,4 @@ UNION ALL SELECT 'ASIGNACIONES',  COUNT(*) FROM asignaciones
 UNION ALL SELECT 'JORNADAS',      COUNT(*) FROM jornadas_asistencia
 UNION ALL SELECT 'REGISTROS',     COUNT(*) FROM registros_asistencia
 UNION ALL SELECT 'REPORTES',      COUNT(*) FROM reportes;
-`
+ `
