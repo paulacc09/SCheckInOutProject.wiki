@@ -6,14 +6,7 @@ El modelo ER representa la estructura de la base de datos del sistema CheckInOut
 derivado del diagrama de clases. Incluye todas las entidades, atributos, 
 tipos de datos, restricciones y relaciones entre tablas.
 
----
-
-## Diagrama
-
-<img width="3750" height="2813" alt="Blank diagram (3)_page-0001" src="https://github.com/user-attachments/assets/0c59bea3-a924-4923-891f-c9803c33ec20" />
-
-
----
+### [Diagrama Entidad Relación](https://drive.google.com/file/d/1Kvsw2Xml7UE_G1V0fALaY2CTgfuoQg7C/view?usp=sharing)
 
 ## Decisiones de diseño
 
