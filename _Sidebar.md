@@ -24,6 +24,7 @@
 * [Diagrama de Secuencia](https://github.com/paulacc09/SCheckInOutProject/wiki/Diagramas-de-Secuencias)
 * [Diagramas de Casos de Uso](https://github.com/paulacc09/SCheckInOutProject/wiki/Diagrama-de-casos-de-uso)
 * [User Flow](https://github.com/paulacc09/SCheckInOutProject/wiki/User-Flow)
+* [Diagrama ER](https://github.com/paulacc09/SCheckInOutProject/wiki/Diagrama-ER)
 
 ***
 
