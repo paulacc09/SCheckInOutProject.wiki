@@ -6,8 +6,12 @@ Durante el desarrollo del sistema CheckInOut se utilizarán diversas herramienta
 | Vite | Frontend | Configuración y ejecución del proyecto React | Ofrece tiempos de compilación muy rápidos frente a alternativas como Create React App |
 | Tailwind CSS | Frontend | Diseño de estilos de la aplicación | Agiliza el diseño sin salir del HTML; evita conflictos de CSS global |
 | Node.js | Backend | Desarrollo de la lógica del servidor | Mismo lenguaje que el frontend (JS), facilitando el trabajo del equipo |
-| Express.js | Backend | Creación de APIs y gestión de rutas | Framework minimalista y flexible, ideal para APIs REST sencillas | 
-| PostgreSQL | Base de datos | Almacenamiento de información del sistema | Base de datos relacional robusta, adecuada para registros de asistencia con integridad referencial |
+| Express.js | Backend | Creación de APIs y gestión de rutas | Framework minimalista y flexible, ideal para APIs REST sencillas |
+| Passport.js | Backend | Implementación de autenticación de usuarios | Permite integrar estrategias de autenticación seguras como Google OAuth 2.0 |
+| Google OAuth 2.0 | Autenticación | Inicio de sesión mediante cuentas Google | Facilita el acceso seguro y mejora la experiencia de autenticación |
+| MySQL | Base de datos | Almacenamiento de información del sistema | Base de datos relacional utilizada para gestionar usuarios, asistencias y registros del sistema |
+| Railway | Despliegue / Base de datos | Alojamiento de la base de datos en la nube | Permite administrar servicios y conexiones de base de datos de forma sencilla |
+| Vercel | Despliegue | Hospedaje y despliegue automático del frontend | Facilita la integración continua y despliegue conectado con GitHub |
 | Figma | Diseño | Creación de prototipos y mockups | Permite trabajo colaborativo en tiempo real en diseño de interfaces |
 | Git | Control de versiones | Gestión de cambios en el código | Estándar de la industria para trabajo en equipo sobre código |
 | GitHub | Repositorio | Trabajo colaborativo y almacenamiento del proyecto | Integra repositorio, wiki y gestión de tareas en una sola plataforma |
