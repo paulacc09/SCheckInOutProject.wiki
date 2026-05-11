@@ -47,6 +47,11 @@
 * [Herramientas](https://github.com/paulacc09/SCheckInOutProject/wiki/Herramientas)
 * [BD](https://github.com/paulacc09/SCheckInOutProject/wiki/BD)
 
+### Configuración del Proyecto
+
+* [Instalación y Configuración](https://github.com/paulacc09/SCheckInOutProject/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n)
+
+***
 ***
 ### Protección de datos
 
