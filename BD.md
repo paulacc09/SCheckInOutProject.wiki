@@ -1,7 +1,26 @@
-` -- ============================================================
--- CHECKINOUT - BASE DE DATOS FINAL (PRODUCCIÓN)
--- ============================================================
+# BD
 
+La base de datos del sistema CheckInOut se encuentra desarrollada en MySQL y alojada en Railway para facilitar el acceso remoto y la administración en la nube.
+
+La estructura de la base de datos está diseñada para gestionar empresas, usuarios, trabajadores, obras, asistencias, reportes y auditoría del sistema, manteniendo integridad referencial mediante claves foráneas y restricciones de validación.
+
+Además, se implementan índices y vistas SQL para optimizar consultas relacionadas con asistencia diaria, reportes y control de ausencias.
+
+La conexión a la base de datos se realiza mediante variables de entorno configuradas en el backend del proyecto.
+
+Variables utilizadas:
+
+- DB_HOST
+- DB_PORT
+- DB_USER
+- DB_PASSWORD
+- DB_NAME
+
+```sql
+-- ============================================================
+-- CHECKINOUT - ESTRUCTURA PRINCIPAL DE BASE DE DATOS
+-- ============================================================
+```
 DROP DATABASE IF EXISTS checkinout;
 CREATE DATABASE checkinout CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE checkinout;
