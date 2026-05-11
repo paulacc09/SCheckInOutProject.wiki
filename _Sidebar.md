@@ -52,7 +52,6 @@
 * [Instalación y Configuración](https://github.com/paulacc09/SCheckInOutProject/wiki/Instalaci%C3%B3n-y-Configuraci%C3%B3n)
 
 ***
-***
 ### Protección de datos
 
 * [Protección de datos](https://github.com/paulacc09/SCheckInOutProject/wiki/Protecci%C3%B3n-de-Datos)
