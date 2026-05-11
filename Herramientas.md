@@ -7,7 +7,7 @@ Durante el desarrollo del sistema CheckInOut se utilizarán diversas herramienta
 | Tailwind CSS | Frontend | Diseño de estilos de la aplicación | Agiliza el diseño sin salir del HTML; evita conflictos de CSS global |
 | Node.js | Backend | Desarrollo de la lógica del servidor | Mismo lenguaje que el frontend (JS), facilitando el trabajo del equipo |
 | Express.js | Backend | Creación de APIs y gestión de rutas | Framework minimalista y flexible, ideal para APIs REST sencillas |
-| Passport.js | Backend | Implementación de autenticación de usuarios | Permite integrar estrategias de autenticación seguras como Google OAuth 2.0 |
+| Passport.js | Backend | Autenticación de usuarios | Permite implementar autenticación segura mediante estrategias como Google OAuth |
 | Google OAuth 2.0 | Autenticación | Inicio de sesión mediante cuentas Google | Facilita el acceso seguro y mejora la experiencia de autenticación |
 | MySQL | Base de datos | Almacenamiento de información del sistema | Base de datos relacional utilizada para gestionar usuarios, asistencias y registros del sistema |
 | Railway | Despliegue / Base de datos | Alojamiento de la base de datos en la nube | Permite administrar servicios y conexiones de base de datos de forma sencilla |
