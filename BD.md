@@ -1,5 +1,3 @@
-# BD
-
 La base de datos del sistema CheckInOut se encuentra desarrollada en MySQL y alojada en Railway para facilitar el acceso remoto y la administración en la nube.
 
 La estructura de la base de datos está diseñada para gestionar empresas, usuarios, trabajadores, obras, asistencias, reportes y auditoría del sistema, manteniendo integridad referencial mediante claves foráneas y restricciones de validación.
