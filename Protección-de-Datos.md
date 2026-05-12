@@ -23,6 +23,8 @@ El sistema CheckInOut maneja información personal de los trabajadores, usuarios
 - El acceso a la información está restringido por roles y permisos dentro del sistema.
 - Los tokens de sesión cuentan con tiempo de expiración para reducir riesgos de acceso no autorizado.
 - La base de datos se encuentra alojada en Railway con acceso controlado mediante variables de entorno.
+- Las imágenes y documentos se gestionan mediante Cloudinary para almacenamiento seguro en la nube.
+- El envío de correos electrónicos y notificaciones se realiza mediante Brevo.
 
 ---
 
