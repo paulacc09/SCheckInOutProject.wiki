@@ -12,6 +12,8 @@ Durante el desarrollo del sistema CheckInOut se utilizarán diversas herramienta
 | MySQL | Base de datos | Almacenamiento de información del sistema | Base de datos relacional utilizada para gestionar usuarios, asistencias y registros del sistema |
 | Railway | Despliegue / Base de datos | Alojamiento de la base de datos en la nube | Permite administrar servicios y conexiones de base de datos de forma sencilla |
 | Vercel | Despliegue | Hospedaje y despliegue automático del frontend | Facilita la integración continua y despliegue conectado con GitHub |
+| Cloudinary | Gestión de archivos | Almacenamiento y generación de URLs de imágenes y documentos | Permite administrar archivos multimedia en la nube de forma segura y eficiente |
+| Brevo | Comunicación | Envío y reenvío de correos electrónicos del sistema | Facilita la gestión de notificaciones y correos automatizados |
 | Figma | Diseño | Creación de prototipos y mockups | Permite trabajo colaborativo en tiempo real en diseño de interfaces |
 | Git | Control de versiones | Gestión de cambios en el código | Estándar de la industria para trabajo en equipo sobre código |
 | GitHub | Repositorio | Trabajo colaborativo y almacenamiento del proyecto | Integra repositorio, wiki y gestión de tareas en una sola plataforma |
